@@ -367,52 +367,6 @@ h1, h2, h3, h4, .brand-logo {
   margin-bottom: 1rem;
 }
 
-.btn-about-pill {
-  display: inline-flex;
-  align-items: center;
-  padding: 0.6rem 1.25rem;
-  border-radius: 999px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  text-decoration: none;
-  transition: all 0.25s ease;
-}
-
-.btn-about-dark {
-  background: var(--purple-900);
-  color: #ffffff;
-}
-
-.btn-about-dark:hover {
-  background: var(--purple-700);
-  color: #ffffff;
-  transform: translateY(-2px);
-}
-
-.btn-about-purple {
-  background: var(--purple-100);
-  color: var(--purple-700);
-  border: 1px solid rgba(109, 40, 217, 0.2);
-}
-
-.btn-about-purple:hover {
-  background: var(--purple-600);
-  color: #ffffff;
-  transform: translateY(-2px);
-}
-
-.btn-about-outline {
-  background: #ffffff;
-  color: var(--text-dark);
-  border: 1px solid #d1d5db;
-}
-
-.btn-about-outline:hover {
-  border-color: var(--purple-500);
-  color: var(--purple-600);
-  transform: translateY(-2px);
-}
-
 .info-card {
   background: var(--card-bg);
   backdrop-filter: blur(12px);
@@ -674,6 +628,26 @@ h1, h2, h3, h4, .brand-logo {
   margin-bottom: 0.85rem;
 }
 
+.timeline-bullets {
+  padding-left: 1.15rem;
+  margin: 0;
+  font-size: 0.88rem;
+  line-height: 1.62;
+  color: var(--text-body);
+}
+
+.timeline-bullets li {
+  margin-bottom: 0.35rem;
+}
+
+.timeline-bullets li:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-bullets li::marker {
+  color: var(--purple-600);
+}
+
 .timeline-tech-box {
   background: #f3effb;
   border-left: 3px solid var(--purple-500);
@@ -736,6 +710,12 @@ h1, h2, h3, h4, .brand-logo {
   border-radius: 999px;
   font-size: 0.74rem;
   font-weight: 700;
+}
+
+.cert-status-badge-progress {
+  background: var(--purple-100);
+  color: var(--purple-800);
+  border: 1px solid rgba(109, 40, 217, 0.24);
 }
 
 .cert-card {
@@ -1187,11 +1167,6 @@ h1, h2, h3, h4, .brand-logo {
   .contact-form-panel {
     padding: 1.2rem;
     border-radius: 16px;
-  }
-
-  .btn-about-pill {
-    width: 100%;
-    justify-content: center;
   }
 }
 

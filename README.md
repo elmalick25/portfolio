@@ -1,11 +1,13 @@
 # Portfolio Professionnel — El Hadji Malick SY
 
-Bienvenue sur le dépôt de mon **Portfolio professionnel**, conçu pour accompagner mes candidatures **Campus France** (Master Informatique / Génie Logiciel / IA & Cybersécurité) ainsi que mes recherches de stage et d'alternance.
+Bienvenue sur le dépôt de mon **Portfolio professionnel**, mettant en valeur mes réalisations en **Génie Logiciel Full Stack**, en **Cybersécurité** et en **Intelligence Artificielle**.
 
 ## 👤 Profil
 - **Nom :** El Hadji Malick SY
 - **Formation :** Licence 3 Informatique — Option Génie Logiciel à l'Université Iba Der Thiam de Thiès (UIDT)
-- **Domaines clés :** Développement Full Stack (Java / Spring Boot, Python / Django, React 19, Angular), Intelligence Artificielle temps réel & Cybersécurité (Junior SOC Analyst)
+- **Domaines clés :** Développement Full Stack (Java / Spring Boot, Python / Django, React 19, Angular), Cybersécurité (Analyse SOC, Sécurité Applicative, DevSecOps) & Intelligence Artificielle temps réel
+- **Certifications obtenues :** Analyste Junior en Cybersécurité (Programme FORCE-N), Introduction to Cybersecurity (Cisco Networking Academy), Claude 101 (Anthropic)
+- **Vie associative :** Président de la Commission Sociale — Club Informatique de l'UIDT
 
 ## 🚀 Structure du projet
 ```text
@@ -15,11 +17,10 @@ Bienvenue sur le dépôt de mon **Portfolio professionnel**, conçu pour accompa
 │   └── portfolio.css   # Design system Lavande / Indigo & Glassmorphism
 ├── js/
 │   └── portfolio.js    # Navigation ScrollSpy, menu mobile & formulaire de contact
-├── images/
-│   └── unnamed.jpg     # Photo de profil
-└── projet-cv/          # Mon CV en ligne intégré (version synthétique & imprimable PDF)
+├── images/             # Photo de profil & favicon vectoriel
+├── certificats/        # Attestations officielles PDF vérifiables
+└── projet-cv/          # Mon CV en ligne intégré (calibré 1-page A4 & exportable HD)
     ├── index.html
     ├── css/style.css
     └── JS/cv.js
 ```
-
