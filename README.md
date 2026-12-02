@@ -6,7 +6,7 @@ Bienvenue sur le dépôt de mon **Portfolio professionnel**, mettant en valeur m
 - **Nom :** El Hadji Malick SY
 - **Formation :** Licence 3 Informatique — Option Génie Logiciel à l'Université Iba Der Thiam de Thiès (UIDT)
 - **Domaines clés :** Développement Full Stack (Java / Spring Boot, Python / Django, React 19, Angular), Cybersécurité (Analyse SOC, Sécurité Applicative, DevSecOps) & Intelligence Artificielle temps réel
-- **Certifications obtenues :** Analyste Junior en Cybersécurité (Programme FORCE-N), Introduction to Cybersecurity (Cisco Networking Academy), Claude 101 (Anthropic)
+- **Certifications obtenues :** Développement Logiciel Java — Spring Boot & Angular (Programme FORCE-N, 6 mois), Analyste Junior en Cybersécurité (Programme FORCE-N), Introduction to Cybersecurity (Cisco Networking Academy), Claude 101 (Anthropic)
 - **Vie associative :** Président de la Commission Sociale — Club Informatique de l'UIDT
 
 ## 🚀 Structure du projet

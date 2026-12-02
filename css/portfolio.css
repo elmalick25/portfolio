@@ -712,12 +712,6 @@ h1, h2, h3, h4, .brand-logo {
   font-weight: 700;
 }
 
-.cert-status-badge-progress {
-  background: var(--purple-100);
-  color: var(--purple-800);
-  border: 1px solid rgba(109, 40, 217, 0.24);
-}
-
 .cert-card {
   min-width: 0;
 }
