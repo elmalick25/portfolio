@@ -936,9 +936,65 @@ h1, h2, h3, h4, .brand-logo {
   transition: all 0.25s ease;
 }
 
-.btn-submit-purple:hover {
+.btn-submit-purple:hover:not(:disabled) {
   transform: translateY(-2px);
   box-shadow: 0 14px 28px rgba(91, 33, 182, 0.35);
+}
+
+.btn-submit-purple:disabled {
+  opacity: 0.78;
+  cursor: not-allowed;
+}
+
+.contact-form-status {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1.5;
+  animation: statusFadeIn 0.25s ease;
+}
+
+.contact-form-status[hidden] {
+  display: none !important;
+}
+
+.contact-form-status i {
+  font-size: 1.05rem;
+  line-height: 1.35;
+  flex-shrink: 0;
+}
+
+.contact-form-status.is-success {
+  background: #ecfdf5;
+  border: 1px solid #a7f3d0;
+  color: #065f46;
+}
+
+.contact-form-status.is-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #991b1b;
+}
+
+.contact-form-status.is-error a {
+  color: #7f1d1d;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+@keyframes statusFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 /* ==================== 8. FOOTER ==================== */
