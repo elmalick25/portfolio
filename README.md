@@ -8,6 +8,7 @@ Bienvenue sur le dépôt de mon **Portfolio professionnel**, mettant en valeur m
 - **Domaines clés :** Développement Full Stack (Java / Spring Boot, Python / Django, React 19, Angular), Cybersécurité (Analyse SOC, Sécurité Applicative, DevSecOps) & Intelligence Artificielle temps réel
 - **Certifications obtenues :** Développement Logiciel Java — Spring Boot & Angular (Programme FORCE-N, 6 mois), Analyste Junior en Cybersécurité / Junior Cybersecurity Analyst Career Path (Cisco Networking Academy & Programme FORCE-N), Claude 101 (Anthropic)
 - **Vie associative :** Président de la Commission Sociale — Club Informatique de l'UIDT
+- **LinkedIn :** [linkedin.com/in/el-hadji-malick-sy-855a09397](https://www.linkedin.com/in/el-hadji-malick-sy-855a09397/)
 
 ## 🚀 Structure du projet
 ```text
